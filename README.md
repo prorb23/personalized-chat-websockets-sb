@@ -1,0 +1,1 @@
+# Personalized one to one chatting application based on websocket . Implemented using spring boot framework.
